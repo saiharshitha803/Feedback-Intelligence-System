@@ -96,6 +96,7 @@ feedback-intelligence-system/
 ├── requirements.txt
 └── README.md
 ```
+git remote add origin https://github.com/saiharshitha803/Feedback-Intelligence-System-Dashboard.git
 
 ---
 
