@@ -1,0 +1,6 @@
+pandas
+streamlit
+textblob
+google-play-scraper
+matplotlib
+reportlab

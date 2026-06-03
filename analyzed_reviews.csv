@@ -1,0 +1,41 @@
+date,review,rating,source,sentiment,confidence
+2026-06-02 08:04:21,good,5,Google Play,Positive,0.7
+2026-06-02 08:04:20,"It's really good helps me to talk with my friends while we're away from each other, and they can't use certain apps",5,Google Play,Positive,0.2630952380952381
+2026-06-02 08:04:19,add account sign,5,Google Play,Neutral,0.0
+2026-06-02 08:03:39,it helps me to communicate with My loved ones,5,Google Play,Positive,0.7
+2026-06-02 08:03:31,Mboko son,5,Google Play,Neutral,0.0
+2026-06-02 08:02:50,school learner,5,Google Play,Neutral,0.0
+2026-06-02 08:01:55,good application,5,Google Play,Positive,0.7
+2026-06-02 08:01:41,mast aap,5,Google Play,Neutral,0.0
+2026-06-02 08:00:46,wrost app i ever seen it delete my chats contect and my id and tell to login again and i login they cannot send any sms missed call and voice call,1,Google Play,Neutral,0.0
+2026-06-02 08:00:05,ramukumar,5,Google Play,Neutral,0.0
+2026-06-02 07:59:41,dad u,4,Google Play,Neutral,0.0
+2026-06-02 07:59:39,works much better even if network is poor but i can use it to call someone,4,Google Play,Positive,0.04999999999999999
+2026-06-02 07:59:04,wow,5,Google Play,Positive,0.1
+2026-06-02 07:58:29,why are you ban my what's app it's not my wrong with what's app,5,Google Play,Negative,0.5
+2026-06-02 07:57:34,ok,5,Google Play,Positive,0.5
+2026-06-02 07:57:15,very best app for,5,Google Play,Positive,1.0
+2026-06-02 07:56:13,good morning 🌞,5,Google Play,Positive,0.7
+2026-06-02 07:55:45,good is very good👍👍😊,5,Google Play,Positive,0.44999999999999996
+2026-06-02 07:55:04,Rahulkumar,5,Google Play,Neutral,0.0
+2026-06-02 07:54:45,good everything,5,Google Play,Positive,0.7
+2025-06-01,App crashes frequently,1,Survey,Positive,0.1
+2025-06-01,Love the interface,5,Survey,Positive,0.5
+2025-06-02,Login issue after update,2,Survey,Neutral,0.0
+2025-06-02,Very smooth experience,5,Survey,Positive,0.52
+2025-06-03,Need dark mode feature,4,Survey,Negative,0.15
+2025-06-03,App freezes on startup,1,Survey,Neutral,0.0
+2025-06-04,Great performance after update,5,Survey,Positive,0.8
+2025-06-04,Notification delay is annoying,2,Survey,Negative,0.8
+2025-06-05,Easy to use and fast,5,Survey,Positive,0.31666666666666665
+2025-06-05,Camera upload not working,1,Survey,Neutral,0.0
+2025-06-06,Excellent user experience,5,Survey,Positive,1.0
+2025-06-06,Login takes too long,2,Survey,Negative,0.05
+2025-06-07,Dark mode looks amazing,5,Survey,Positive,0.22500000000000003
+2025-06-07,Battery consumption is high,2,Survey,Positive,0.16
+2025-06-08,Best app I have used,5,Survey,Positive,1.0
+2025-06-08,Search feature is slow,3,Survey,Negative,0.30000000000000004
+2025-06-09,Love the new update,5,Survey,Positive,0.3181818181818182
+2025-06-09,App crashes while opening camera,1,Survey,Neutral,0.0
+2025-06-10,Very intuitive design,5,Survey,Positive,0.2
+2025-06-10,Need better notification controls,3,Survey,Positive,0.5
